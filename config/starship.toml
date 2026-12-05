@@ -6,7 +6,7 @@ add_newline = true
 command_timeout = 500
 
 format = """
-[](bright-black)$os$username[](fg:bright-black bg:blue)$directory[](fg:blue bg:green)$git_branch$git_commit$git_status[](fg:green bg:purple)$nodejs$python$rust$golang$java$docker_context[](purple)$cmd_duration
+[](yellow)$os$username[](fg:yellow bg:blue)$directory[](fg:yellow bg:black)$git_branch$git_commit$git_status[](fg:green bg:purple)$nodejs$python$rust$golang$java$docker_context[](purple)$cmd_duration
 $status$jobs$character"""
 
 right_format = "$battery$time"
@@ -15,10 +15,11 @@ right_format = "$battery$time"
 [os]
 disabled = false
 format = "[ $symbol ]($style)"
-style = "bg:bright-black fg:white"
+style = "fg:white"
 
 [os.symbols]
-Arch = "󰣇"
+# Arch = "󰭟"
+Arch = ""
 Linux = "󰌽"
 
 [username]
@@ -27,12 +28,12 @@ disabled = true
 # ── folder ───────────────────────────────────────────────
 [directory]
 format = "[ $path ]($style)"
-style = "bg:blue fg:black bold"
+style = "bg:purple fg:green"
 truncation_length = 3
 truncation_symbol = "…/"
 read_only = " 󰌾"
-read_only_style = "bg:blue fg:black"
-repo_root_style = "bg:blue fg:black bold"
+read_only_style = "bg:pink fg:green"
+repo_root_style = "bg:blue fg:green"
 repo_root_format = "[ $repo_root$path ]($style)[$read_only]($read_only_style)"
 
 [directory.substitutions]
@@ -78,27 +79,27 @@ style = "bg:green fg:black bold"
 [nodejs]
 format = "[ $symbol$version ]($style)"
 symbol = " "
-style = "bg:purple fg:white"
+style = "bg:black-bold fg:white"
 [python]
 format = "[ $symbol$version ]($style)"
 symbol = " "
-style = "bg:purple fg:white"
+style = "bg:black-bold fg:white"
 [rust]
 format = "[ $symbol$version ]($style)"
 symbol = " "
-style = "bg:purple fg:white"
+style = "bg:black-bold fg:white"
 [golang]
 format = "[ $symbol$version ]($style)"
 symbol = " "
-style = "bg:purple fg:white"
+style = "bg:black-bold fg:white"
 [java]
 format = "[ $symbol$version ]($style)"
 symbol = " "
-style = "bg:purple fg:white"
+style = "bg:black-bold fg:white"
 [docker_context]
 format = "[ $symbol$context ]($style)"
 symbol = " "
-style = "bg:purple fg:white"
+style = "bg:black-bold fg:white"
 
 # ── how long the last command took ───────────────────────
 [cmd_duration]

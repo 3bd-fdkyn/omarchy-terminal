@@ -19,7 +19,7 @@ source "$OMARCHY_PATH/default/bash/rc"
 [[ -n ${GHOSTTY_RESOURCES_DIR-} ]] && builtin source "$GHOSTTY_RESOURCES_DIR/shell-integration/bash/ghostty.bash"
 
 # uv
-. "$HOME/.local/bin/env"
+# . "$HOME/.local/bin/env"
 
 # fzf: what Ctrl-T / Alt-C search, and how the picker looks
 export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
@@ -57,3 +57,12 @@ command -v direnv &>/dev/null && eval "$(direnv hook bash)"
 
 # ble.sh: attach last, after every prompt/key setup above
 [[ ${BLE_VERSION-} ]] && ble-attach
+
+. "$HOME/.atuin/bin/env"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/la-vaca-dos/.local/bin:$PATH"
+
+# kimi-code
+export PATH="/home/la-vaca-dos/.kimi-code/bin:$PATH"

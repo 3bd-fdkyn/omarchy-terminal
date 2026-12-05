@@ -43,3 +43,4 @@ blehook/eval-after-load keymap_emacs '
   ble-bind -f "C-m"   accept-line
   ble-bind -f "M-RET" newline
 '
+bleopt highlight_syntax=
