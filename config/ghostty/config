@@ -4,7 +4,7 @@
 theme = "12-bit Rainbow"
 
 # Font
-font-family = "JetBrainsMono Nerd Font"
+font-family = "Iosevka Nerd Font Mono"
 font-style = Regular
 font-size = 15
 
@@ -22,7 +22,7 @@ background-blur = true
 
 # Cursor styling
 cursor-style = "block"
-cursor-style-blink = true 
+cursor-style-blink = false 
 
 # Cursor stylIng + SSH session terminfo
 # (all shell integration options must be passed together)
